@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>counter</title>
+    <style>
+    body {
+        font-family: Arial, sans-serif;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        margin: 0;
+    }
+    
+    .counter-container {
+        background: white;
+        padding: 40px;
+        border-radius: 20px;
+        text-align: center;
+        box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+    }
+    
+    #counter {
+        font-size: 48px;
+        text-align: center;
+        width: 200px;
+        margin: 20px;
+        padding: 20px;
+        border: 2px solid #667eea;
+        border-radius: 10px;
+        font-weight: bold;
+    }
+    
+    button {
+        padding: 10px 20px;
+        margin: 5px;
+        font-size: 18px;
+        border: none;
+        border-radius: 8px;
+        cursor: pointer;
+        transition: transform 0.2s;
+    }
+    
+    button:hover {
+        transform: scale(1.05);
+    }
+    
+    button:nth-child(1) { background: #28a745; color: white; }
+    button:nth-child(2) { background: #dc3545; color: white; }
+    button:nth-child(3) { background: #667eea; color: white; }
+</style>
+</head>
+<body>
+     <button onclick="increment()">+</button>
+     <button onclick="decrement()">-</button>
+     <button onclick="reset()">reset</button>
+     <input type="text" id="counter" value="0" readonly>
+
+   <script>
+    let count = 0;
+    function increment(){
+        count++;
+        document.getElementById("counter").value = count;
+    }
+    function decrement(){
+        count--;
+        document.getElementById("counter").value=count;
+    }
+    function reset(){
+count=0;
+document.getElementById("counter").value=count;
+    }
+   </script>
+</body>
+</html>
