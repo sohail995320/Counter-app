@@ -48,16 +48,20 @@
         transform: scale(1.05);
     }
     
-    button:nth-child(1) { background: #28a745; color: white; }
-    button:nth-child(2) { background: #dc3545; color: white; }
-    button:nth-child(3) { background: #667eea; color: white; }
+    button:nth-of-type(1) { background: #28a745; color: white; }
+    button:nth-of-type(2) { background: #dc3545; color: white; }
+    button:nth-of-type(3) { background: #667eea; color: white; }
 </style>
 </head>
 <body>
+     <div class="counter-container">
+     <input type="text" id="counter" value="0" readonly>
+     <div>
      <button onclick="increment()">+</button>
      <button onclick="decrement()">-</button>
      <button onclick="reset()">reset</button>
-     <input type="text" id="counter" value="0" readonly>
+     </div>
+     </div>
 
    <script>
     let count = 0;
